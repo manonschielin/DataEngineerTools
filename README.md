@@ -44,3 +44,22 @@ Au début de la séance suivante, on récupère les éventuelles modifications a
 
 Si vous travaillez sur une machine locale différente, il faut recloner le projet.
 
+## Avancement des TP – Manon Schielin
+
+### 1. Introduction
+
+- [x] Partie 1 – Environnement virtuel Python
+- [x] Partie 2 – Git
+- [x] Partie 3 – Docker
+- [x] Partie 4 – Simple Web Scraping
+- [ ] Partie 5 – Web Scraping avec Selenium
+
+### Suite du cours
+
+- [ ] 2. Scrapy
+- [ ] 3. MongoDB
+- [ ] 4. Redis
+- [ ] 5. Elasticsearch
+- [ ] 6. Projet final
+
+Dernière mise à jour : 27/12/2026
