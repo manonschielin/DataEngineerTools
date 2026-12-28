@@ -56,7 +56,7 @@ Si vous travaillez sur une machine locale différente, il faut recloner le proje
 
 ### Suite du cours
 
-- [ ] 2. Scrapy
+- [x] 2. Scrapy
 - [ ] 3. MongoDB
 - [ ] 4. Redis
 - [ ] 5. Elasticsearch
