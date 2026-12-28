@@ -52,7 +52,7 @@ Si vous travaillez sur une machine locale différente, il faut recloner le proje
 - [x] Partie 2 – Git
 - [x] Partie 3 – Docker
 - [x] Partie 4 – Simple Web Scraping
-- [ ] Partie 5 – Web Scraping avec Selenium
+- [x] Partie 5 – Web Scraping avec Selenium
 
 ### Suite du cours
 
@@ -62,4 +62,4 @@ Si vous travaillez sur une machine locale différente, il faut recloner le proje
 - [ ] 5. Elasticsearch
 - [ ] 6. Projet final
 
-Dernière mise à jour : 27/12/2026
+Dernière mise à jour : 28/12/2026
