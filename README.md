@@ -61,6 +61,7 @@ Si vous travaillez sur une machine locale différente, il faut recloner le proje
   - [x] Introduction
   - [x] Exercice Kickstarter
   - [x] Exercice YouTube
+  - [x] Pipeline MongoDB du projet Wikimedia
 - [ ] 4. Redis
 - [ ] 5. Elasticsearch
 - [ ] 6. Projet final
