@@ -57,10 +57,10 @@ Si vous travaillez sur une machine locale différente, il faut recloner le proje
 ### Suite du cours
 
 - [x] 2. Scrapy
-- [ ] 3. MongoDB
+- [x] 3. MongoDB
   - [x] Introduction
   - [x] Exercice Kickstarter
-  - [ ] Exercice YouTube
+  - [x] Exercice YouTube
 - [ ] 4. Redis
 - [ ] 5. Elasticsearch
 - [ ] 6. Projet final
