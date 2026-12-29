@@ -59,10 +59,10 @@ Si vous travaillez sur une machine locale différente, il faut recloner le proje
 - [x] 2. Scrapy
 - [ ] 3. MongoDB
   - [x] Introduction
-  - [ ] Exercice Kickstarter
+  - [x] Exercice Kickstarter
   - [ ] Exercice YouTube
 - [ ] 4. Redis
 - [ ] 5. Elasticsearch
 - [ ] 6. Projet final
 
-Dernière mise à jour : 28/12/2026
+Dernière mise à jour : 29/12/2026
