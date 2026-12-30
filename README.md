@@ -63,7 +63,7 @@ Si vous travaillez sur une machine locale différente, il faut recloner le proje
   - [x] Exercice YouTube
   - [x] Pipeline MongoDB du projet Wikimedia
 - [x] 4. Redis
-- [ ] 5. Elasticsearch
+- [x] 5. Elasticsearch
 - [ ] 6. Projet final
 
 Dernière mise à jour : 29/12/2026
